@@ -7,7 +7,7 @@
     "typescript": "^5.2.2",
     "vitest": "^0.34.6",
     "vitest-fetch-mock": "^0.2.2",
-    "wrangler": "3.11.0"
+    "wrangler": "4.173.1"
   },
   "private": true,
   "scripts": {
